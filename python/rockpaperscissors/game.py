@@ -30,4 +30,8 @@ while True:
         print("Please input a valid number: \n")
         continue
 
+    while choice < 1 or choice > 3:
+        choice = int(input("Please input the right optionn(1-3)"))
+
+    user_choice = choices[choice -1]
 
